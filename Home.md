@@ -13,17 +13,17 @@ It will works on any Linux and Linux based operating systems including android. 
 
 1. clone or download this [repo](https://github.com/SmartPack/f-zip) into your Linux PC or Android device.
 
-2. copy "boot.img", if any, into the root folder. **Caution**: This feature is by default optimized for Samsung Galaxy S5 (kltexxx). Proper modification in the “fzip.sh” (_line# 30_) will be required for other devices. Don’t worry, you can easily find such details from any other working ROM/Kernel zip.
+2. copy "**boot.img**", if any, into the root folder. **Caution**: This feature is by default optimized for Samsung Galaxy S5 (kltexxx). Proper modification in the “fzip.sh” (_line# 30_) will be required for other devices. Don’t worry, you can easily find such details from any other working ROM/Kernel zip.
 
-3. copy the app folder(s) in to "**/system/priv-app/**" or/and "**system/app/**". You may also copy the “**.apk**” file(s) directly to “**/system/app/**” or/and “**/system/priv-app/**” (without folder) if your app/ROM supports to do so.
+3. copy the **app folder(s)** in to "**/system/priv-app/**" or/and "**system/app/**". You may also copy the “**.apk**” file(s) directly to “**/system/app/**” or/and “**/system/priv-app/**” (without folder) if your app/ROM supports to do so.
  
-4. copy library (typically “**.so**”) file(s), if any, into “**/system/lib/**”
+4. copy **library** (typically “**.so**”) file(s), if any, into “**/system/lib/**”
 
-5. copy framework (typically “**.jar**”) file(s), if any, into “**/system/framework/**”
+5. copy **framework** (typically “**.jar**”) file(s), if any, into “**/system/framework/**”
 
-6. copy framework-res.apk, if any, into “**/system/framework/**”
+6. copy **framework-res.apk**, if any, into “**/system/framework/**”
 
-7. copy bootanimation.zip (only for aosp ROMs) file, if any, into “**/system/media/**”
+7. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**/system/media/**”
 
 8. modify fzip.sh accordingly (please see instructions)
 
