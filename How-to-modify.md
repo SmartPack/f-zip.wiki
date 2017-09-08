@@ -12,21 +12,27 @@ Open “fzip.sh” and carefully edit the following parameters.
 **please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"**
 
 ### PROJECT_VERSION=""
-please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing"
-COPYRIGHT="" # If left as such, it will display "(c)"
-BOOT_PARTITION="/dev/block/platform/msm_sdcc.1/by-name/boot"
-Please provide exact path to the boot partition of your device
-DEV_MSG=""
-Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.
-APP1=""
-APP2=""
-APP3=""
-APP4=""
-APP5=""
-Please provide the exact system/app folder name(s) (should be case sensitive). Please leave as such (APP1="") if you do not have a “folder” to be added to "system/app"
-PRIV_APP1=""
-PRIV_APP2=""
-PRIV_APP3=""
-PRIV_APP4=""
-PRIV_APP5=""
-Please provide the exact system/priv-app folder name(s) (should be case sensitive). Please leave as such (PRIV_APP1="") if you do not have a “folder” to be added to "system/priv-app"
+**please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing"**
+
+**COPYRIGHT=""** 
+**If left as such, it will display "(c)"**
+
+### BOOT_PARTITION="/dev/block/platform/msm_sdcc.1/by-name/boot"
+**Please provide exact path to the boot partition of your device**
+
+### DEV_MSG=""
+**Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.**
+
+### APP1=""
+### APP2=""
+### APP3=""
+### APP4=""
+### APP5=""
+**Please provide the exact system/app folder name(s) (should be case sensitive). Please leave as such (APP1="") if you do not have a “folder” to be added to "system/app"**
+
+### PRIV_APP1=""
+### PRIV_APP2=""
+### PRIV_APP3=""
+### PRIV_APP4=""
+### PRIV_APP5=""
+**Please provide the exact system/priv-app folder name(s) (should be case sensitive). Please leave as such (PRIV_APP1="") if you do not have a “folder” to be added to "system/priv-app"**
