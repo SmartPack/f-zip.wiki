@@ -9,7 +9,7 @@ Open “fzip.sh” and carefully edit the following parameters.
 # Variables to be set manually
 
 ### PROJECT_NAME=""
-# please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"
+**please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"**
 
 ### PROJECT_VERSION=""
 please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing"
