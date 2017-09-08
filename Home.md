@@ -34,4 +34,4 @@ It will works on any Linux and Linux based operating systems including android. 
 
 11. The recovery flashable zip file will be generated in the root folder
 
-[### How-to-modify shell script?](https://github.com/SmartPack/f-zip/wiki/How-to-modify)
+### [How-to-modify shell script](https://github.com/SmartPack/f-zip/wiki/How-to-modify)?
