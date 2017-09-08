@@ -6,8 +6,9 @@ Open “fzip.sh” and carefully edit the following parameters.
 1. If you are using an Android device, you should use a suitable script editor for making necessary modifications on “fzip.sh” (only tested using DroidEdit).
 1. If you are windows, you should use “gedit” or “Notepad++” to edit the “fzip.sh”. Using a non-supported program like ‘notepad’ or “wordpad” likely results the damage of this script.
 
-**Variables to be set manually**
-PROJECT_NAME=""
+# Variables to be set manually
+
+## PROJECT_NAME=""
 please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"
 PROJECT_VERSION=""
 please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing"
