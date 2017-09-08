@@ -7,44 +7,30 @@ Open “fzip.sh” and carefully edit the following parameters.
 
 **Variables to be set manually**
 
-**# P1**      # please-enter-without-space. If left as such, it will display "Flashing" 'PROJECT_VERSION'
+**PROJECT_NAME=""	**	
+# please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"
 
-**PROJECT_NAME=""**
+**PROJECT_VERSION=""**	
+# please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing" 
 
-**# P2**      # please-enter-without-space. If left as such, it will display "Flashing 'PROJECT_NAME'"
+**COPYRIGHT=""**		# If left as such, it will display "(c)"
 
-**PROJECT_VERSION=""**
+BOOT_PARTITION="/dev/block/platform/msm_sdcc.1/by-name/boot"	
+# Please provide exact path to the boot partition of your device
 
-Please leave both P1 and P2 as such, if you want to simply display "Flashing"
+**DEV_MSG=""**		
+# Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.
 
-**# P3**      # If left as such, it will display "(c)"
+APP1=""
+APP2=""
+APP3=""
+APP4=""
+APP5=""
+# Please provide the exact system/app folder name(s) (should be case sensitive). Please leave as such (APP1="") if you do not have a “folder” to be added to "system/app"
 
-**COPYRIGHT=""**
-
-**# P4**      # Please provide the exact system/app(s) name(s) (should be case sensitive). Please leave as such (APP1="") if you do not have a “folder” to be added to "system/app"
-
-**APP1="" **
-
-**APP2="" **
-
-**APP3="" **
-
-**APP4="" **
-
-**APP5=""**
-
-**# P5**      # Please provide the exact system/priv-app(s) name(s) (should be case sensitive). Please leave as such (PRIV_APP1="") if you do not have a “folder” to be added to "system/priv-app"
-
-**PRIV_APP1="" **
-
-**PRIV_APP2="" **
-
-**PRIV_APP3="" **
-
-**PRIV_APP4="" **
-
-**PRIV_APP5=""**
-
-**# P0**      # Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip. Please leave as such (DEV_MSG="") if you are kind enough to show thanks message by the developer.
-
-**DEV_MSG=""** 
+PRIV_APP1=""
+PRIV_APP2=""
+PRIV_APP3=""
+PRIV_APP4=""
+PRIV_APP5=""
+# Please provide the exact system/priv-app folder name(s) (should be case sensitive). Please leave as such (PRIV_APP1="") if you do not have a “folder” to be added to "system/priv-app"
