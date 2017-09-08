@@ -1,4 +1,5 @@
-## F-zip: Universal recovery flashable zip generator for Linux & android _by_ sunilpaulmathew@xda-developers.com
+## F-zip: Universal recovery flashable zip generator for Linux & android 
+_by_ sunilpaulmathew@xda-developers.com
 
 **What is F-zip about?**
 "F-zip is a universal shell script designed to make recovery flashable zip files with a few simple steps“
