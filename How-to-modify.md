@@ -7,18 +7,22 @@ Open “fzip.sh” and carefully edit the following parameters.
 
 **Variables to be set manually**
 
-**PROJECT_NAME=""	**	
+**PROJECT_NAME=""**
+	
 # please-enter-without-space. If left as such, it will display "Flashing version PROJECT_VERSION"
 
-**PROJECT_VERSION=""**	
+**PROJECT_VERSION=""**
+	
 # please-enter-without-space. If left as such, it will display "Flashing PROJECT_NAME v. Please leave the above two as such, if you want to simply display "Flashing" 
 
 **COPYRIGHT=""**		# If left as such, it will display "(c)"
 
 BOOT_PARTITION="/dev/block/platform/msm_sdcc.1/by-name/boot"	
+
 # Please provide exact path to the boot partition of your device
 
-**DEV_MSG=""**		
+**DEV_MSG=""**
+		
 # Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.
 
 APP1=""
