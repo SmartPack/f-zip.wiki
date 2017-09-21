@@ -4,7 +4,7 @@ Open “fzip.sh” and carefully edit the following parameters.
 
 1. Do not touch anything else other than listed here unless you know what you are doing.
 1. If you are using an Android device, you should use a suitable script editor for making necessary modifications on “fzip.sh” (only tested using DroidEdit).
-1. If you are windows, you should use “gedit” or “Notepad++” to edit the “fzip.sh”. Using a non-supported program like ‘notepad’ or “wordpad” likely results the damage of this script.
+1. If you are in windows, you should use “gedit” or “Notepad++” to edit the “fzip.sh”. Using a non-supported program like ‘notepad’ or “wordpad” likely results the damage of this script.
 
 # Variables to be set manually
 
