@@ -20,9 +20,6 @@ Open “fzip.sh” and carefully edit the following parameters.
 ### BOOT_PARTITION="/dev/block/platform/msm_sdcc.1/by-name/boot"
 **Please provide exact path to the boot partition of your device**
 
-### DEV_MSG=""
-**Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.**
-
 ### APP1=""
 ### APP2=""
 ### APP3=""
@@ -30,9 +27,24 @@ Open “fzip.sh” and carefully edit the following parameters.
 ### APP5=""
 **Please provide the exact system/app folder name(s) (should be case sensitive). Please leave as such (APP1="") if you do not have a “folder” to be added to "system/app"**
 
+### APP=""		
+**Please enter y (APP="y") if you want to add an app(s) directly to "/system/app/" (without a separate folder).**
+
 ### PRIV_APP1=""
 ### PRIV_APP2=""
 ### PRIV_APP3=""
 ### PRIV_APP4=""
 ### PRIV_APP5=""
 **Please provide the exact system/priv-app folder name(s) (should be case sensitive). Please leave as such (PRIV_APP1="") if you do not have a “folder” to be added to "system/priv-app"**
+
+### PRIV_APP=""		
+**Please enter y (APP="y") if you want to add an app(s) directly to "/system/priv-app/" (without a separate folder).**
+
+### LIBRARY=""		
+**Please enter y (LIBRARY="y") if you want to add ".so" file(s) to "/system/lib/"**
+
+### FRAMEWORK=""	
+**Please enter y (FRAMEWORK="y") if you want to add ".jar" file(s) to "/system/framework/"**
+
+### DEV_MSG=""
+**Please enter n (DEV_MSG="n") if you want to hide thanks message by the developer from your recovery zip.**
