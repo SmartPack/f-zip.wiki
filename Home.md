@@ -26,7 +26,7 @@ It will works on any Linux and Linux based operating systems including android. 
 
 7. copy **framework-res.apk**, if any, into “**/working/framework/**”.
 
-8. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**working**”.
+8. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**working**” directory.
 
 9. modify fzip.sh accordingly (please see instructions).
 
