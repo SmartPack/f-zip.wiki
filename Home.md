@@ -16,21 +16,23 @@ It will works on any Linux and Linux based operating systems including android. 
 
 2. copy "**boot.img**", if any, into the “**working**” directory. **Caution**: This feature is by default optimized for Samsung Galaxy S5 (kltexxx). Proper modification in the “fzip.sh” (_line# 30_) will be required for other devices. Don’t worry, you can easily find such details from any other working ROM/Kernel zip.
 
-3. copy the **app folder(s)** in to "**/working/system/priv-app/**" or/and "**/working/system/app/**". You may also copy the “**.apk**” file(s) directly to “**/working/system/app/**” or/and “**/working/system/priv-app/**” (without folder) if your app/ROM supports to do so.
+3. copy the **app folder(s)** in to "**/working/priv-app/**" or/and "**/working/app/**". You may also copy the “**.apk**” file(s) directly to “**/working/app/**” or/and “**/working/priv-app/**” (without folder) if your app/ROM supports to do so.
  
-4. copy **library** (typically “**.so**”) file(s), if any, into “**/working/system/lib/**”.
+4. copy **library** (typically “**.so**”) file(s), if any, into “**/working/lib/**”.
 
-5. copy **framework** (typically “**.jar**”) file(s), if any, into “**/working/system/framework/**”.
+5. copy **modules** (typically “**.ko**”) file(s), if any, into “**/working/modules/**”.
 
-6. copy **framework-res.apk**, if any, into “**/working/system/framework/**”.
+6. copy **framework** (typically “**.jar**”) file(s), if any, into “**/working/framework/**”.
 
-7. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**working**”.
+7. copy **framework-res.apk**, if any, into “**/working/framework/**”.
 
-8. modify fzip.sh accordingly (please see instructions).
+8. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**working**”.
 
-9. open terminal and **cd** to the root folder of f-zip.
+9. modify fzip.sh accordingly (please see instructions).
 
-10. run "**. fzip.sh**" (in Linux) or “**sh fzip.sh**” (in android).
+10. open terminal and **cd** to the root folder of f-zip.
+
+11. run "**. fzip.sh**" (in Linux) or “**sh fzip.sh**” (in android).
 
 11. The recovery flashable zip file will be generated in the “**output**”  folder.
 
