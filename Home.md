@@ -18,9 +18,9 @@ It will works on any Linux and Linux based operating systems including android. 
 
 3. copy the **app folder(s)** in to "**/working/priv-app/**" or/and "**/working/app/**". You may also copy the “**.apk**” file(s) directly to “**/working/app/**” or/and “**/working/priv-app/**” (without folder) if your app/ROM supports to do so.
  
-4. copy **library** (typically “**.so**”) file(s), if any, into “**/working/lib/**”.
+4. copy **library** (typically “**.so**”) file(s), if any, into “**/working/lib/**” (“**/working/oreo/lib/**” for Android Oreo and above).
 
-5. copy **modules** (typically “**.ko**”) file(s), if any, into “**/working/modules/**”.
+5. copy **modules** (typically “**.ko**”) file(s), if any, into “**/working/modules/**” (“**/working/oreo/modules/**” for Android Oreo and above).
 
 6. copy **framework** (typically “**.jar**”) file(s), if any, into “**/working/framework/**”.
 
@@ -28,12 +28,14 @@ It will works on any Linux and Linux based operating systems including android. 
 
 8. copy **bootanimation.zip** (only for aosp ROMs) file, if any, into “**working**” directory.
 
-9. modify fzip.sh accordingly (please see instructions).
+9. copy **mixer_paths.xml**, if any, into “**working**” (“**/working/oreo/**” for Android Oreo and above) directory.
 
-10. open terminal and **cd** to the root folder of f-zip.
+10. modify fzip.sh accordingly (please see instructions).
 
-11. run "**. fzip.sh**" (in Linux) or “**sh fzip.sh**” (in android).
+11. open terminal and **cd** to the root folder of f-zip.
 
-11. The recovery flashable zip file will be generated in the “**output**”  folder.
+12. run "**. fzip.sh**" (in Linux) or “**sh fzip.sh**” (in android).
+
+13. The recovery flashable zip file will be generated in the “**output**”  folder.
 
 ### [How-to-modify shell script](https://github.com/SmartPack/f-zip/wiki/How-to-modify)?
